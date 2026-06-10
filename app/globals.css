@@ -1,26 +1,26 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@theme {
+  /* ... твои старые цвета ... */
+  --color-primary: #03251a;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #1b3b2f;
+  
+  --color-secondary: #99461b;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #ff9563;
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  /* НОВЫЕ ЦВЕТА: Synthetic Pulse */
+  --color-neon-green: #39FF14;
+  --color-neon-cyan: #00FBFB;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --radius-lg: 1rem;
+
+  --font-serif: var(--font-noto-serif), serif;
+  --font-sans: var(--font-lexend), sans-serif;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-background);
+  color: var(--color-on-background);
 }
